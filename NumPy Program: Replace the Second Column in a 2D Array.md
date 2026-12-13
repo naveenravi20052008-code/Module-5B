@@ -35,5 +35,6 @@ print(updated_array)
 
 ## Output
 <img width="562" height="355" alt="image" src="https://github.com/user-attachments/assets/444ce9a7-6f0c-4157-b1e3-dfe5b2840990" />
+
 ## Result
 The program replaces the second column of the input array with the new column.
