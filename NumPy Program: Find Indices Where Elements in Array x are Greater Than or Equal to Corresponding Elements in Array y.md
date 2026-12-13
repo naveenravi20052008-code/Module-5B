@@ -14,8 +14,16 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-Add code here
+import numpy as np
+
+x = np.array([2, 5, 7, 4, 9])
+y = np.array([3, 5, 6, 6, 8])
+
+indices = np.where(x >= y)[0]
+print("Indices:", indices)
 
 ## Output
+<img width="297" height="136" alt="image" src="https://github.com/user-attachments/assets/5fd8dc64-533c-4204-8931-168699f87e0d" />
 
 ## Result
+The program prints the zero-based indices where each element in x is greater than or equal to the corresponding element in y.
