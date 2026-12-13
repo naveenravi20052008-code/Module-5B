@@ -42,3 +42,4 @@ print(combined_df)
 <img width="345" height="282" alt="image" src="https://github.com/user-attachments/assets/8bd1c8df-741c-4a9d-9191-48b4eb612553" />
 
 ## Result
+The program concatenates the two DataFrames row-wise and stores the combined data in combined_df.
